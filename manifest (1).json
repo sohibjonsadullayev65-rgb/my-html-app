@@ -1,0 +1,16 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "My HTML App",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "HTML App",
+  "start_url": "/",
+  "theme_color": "#070b18",
+  "description": "Fast and lightweight desktop web application.",
+  "id": "https://sohibjonsadullayev65-rgb.github.io/my-html-app/",
+  "categories": [
+    "games"
+  ]
+}
